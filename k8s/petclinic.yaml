@@ -4,7 +4,6 @@ metadata:
   name: petclinic
   namespace: petclinic
 spec:
-  type: LoadBalancer
   replicas: 1
   selector:
     matchLabels: { app: petclinic }
@@ -47,6 +46,7 @@ metadata:
   labels:
     app: petclinic
 spec:
+  type: LoadBalancer
   selector: { app: petclinic }
   ports:
     - name: http
