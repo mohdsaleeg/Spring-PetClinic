@@ -4,6 +4,7 @@ metadata:
   name: petclinic
   namespace: petclinic
 spec:
+  type: LoadBalancer
   replicas: 1
   selector:
     matchLabels: { app: petclinic }
